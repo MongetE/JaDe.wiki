@@ -14,3 +14,6 @@ As of now, JaDe is only available as a command line tool and works with python. 
 
 ### Can I evaluate it ?
 Yes. Run `python run_eval.py [OPT]`. Details on evaluation process can be found [here](https://github.com/MongetE/JaDe#running-evaluation) and [there](https://github.com/MongetE/JaDe/wiki/Evaluation).
+
+### What do the annotations mean ?
+To detect enjambment, we use a typology that relies heavily on syntactic cues. Thus, we distinguish mainly between enjambment occuring within the same clause (*pb_*, short for *phrase_bounded*), between clauses occupying diffrent grammatical functions (*ex*, short for *expansions*). You can find the whole list of annotations and their meaning [here](https://zenodo.org/record/3992703)
