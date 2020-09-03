@@ -3,8 +3,7 @@
 JaDe is a tool to detect and classify enjambment in English poetry. The aim is to help researchers in stylistics to gather more evidence to support their claims.
 
 ## How do I run it ?
-As of now, JaDe is only available as a command line tool and works with python. So you need python installed, ideally python3.7 or higher.
-Then, you can run `python run.py [OPT]`.   
+As of now, JaDe is only available as a command line tool and works with python. So you need python installed, ideally python3.7 or higher. Once dependencies are installed with `pip install -r requirements.txt`, you can run `python run.py [OPT]`.   
 
 ### Basic analysis
 You can run JaDe on a single file or directory, depending on the argument passed. If `--file` is passed, `--save` can be set to False and the analysis will be shown in the terminal window. Otherwise, `--save` is set to True, so that analysis is saved to disk. `--dir`and `--file` are exclusive.
