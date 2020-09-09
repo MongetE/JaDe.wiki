@@ -9,14 +9,14 @@ You can run JaDe on a single file or directory, depending on the argument passed
 
 ## Batch analysis
 JaDe can be run to analyse directories or files, depending on the arguments passed. For instance:  
-`python run.py --dir sylvia_plath --dir "oscar wilde" --outdir annotated_sylvia_plath --outdir annotated_oscar_wilde` will analyse files in both --dir directories and save them in corresponding --outdir directories. To analyse a batch of files, simple replace `--dir` by `--file`. 
+`python run.py --dir sylvia_plath --dir "oscar wilde" --outdir annotated_sylvia_plath --outdir annotated_oscar_wilde` will analyse files in both --dir directories and save them in corresponding --outdir directories. To analyse a batch of files, simply replace `--dir` by `--file`. 
 
 Make sure to align your input and output directories to avoid mix-up. 
-- [✓] `python run.py --dir sylvia_plath --dir oscar_wilde --outdir annotated_sylvia_plath --outdir annotated_sylvia_plath`
+- [✓] `python run.py --dir sylvia_plath --dir oscar_wilde --outdir annotated_sylvia_plath --outdir annotated_oscar_wilde`
 - [✓] `python run.py --dir sylvia_plath --outdir annotated_sylvia_plath --dir oscar_wilde --outdir annotated_oscar_wilde` 
 - [☓] `python run.py --dir sylvia_plath --dir oscar_wilde --outdir oscar_wilde --outdir sylvia_plath`
 
 ## Missing arguments? 
 JaDe can handle missing values in `--outdir` arguments. For instance, 
-`python run.py --dir sylvia_plath,"oscar wilde" --outdir annotated_sylvia_plath` or `python run.py --dir sylvia_plath,"oscar wilde"` will still work. By default, if no outdir is passed but the `--dir` is used, JaDe will create an `annotated_[dir_name]` directory in your working directory.    
+`python run.py --dir sylvia_plath --dir "oscar wilde" --outdir annotated_sylvia_plath` or `python run.py --dir sylvia_plath --dir "oscar wilde"` will still work. By default, if no outdir is passed but the `--dir` is used, JaDe will create an `annotated_[dir_name]` directory in your working directory.    
 This is also true for the `--file` argument. Note that if you analyse several files at a time, you cannot print them in your terminal windows. 
